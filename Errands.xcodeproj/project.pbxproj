@@ -1,0 +1,593 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E5BF3F9C2B8DDF360023731B /* ErrandsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BF3F9B2B8DDF360023731B /* ErrandsApp.swift */; };
+		E5BF3F9E2B8DDF360023731B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BF3F9D2B8DDF360023731B /* ContentView.swift */; };
+		E5BF3FA02B8DDF380023731B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E5BF3F9F2B8DDF380023731B /* Assets.xcassets */; };
+		E5BF3FA32B8DDF380023731B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E5BF3FA22B8DDF380023731B /* Preview Assets.xcassets */; };
+		E5BF3FAD2B8DDF380023731B /* ErrandsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BF3FAC2B8DDF380023731B /* ErrandsTests.swift */; };
+		E5BF3FB72B8DDF380023731B /* ErrandsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BF3FB62B8DDF380023731B /* ErrandsUITests.swift */; };
+		E5BF3FB92B8DDF380023731B /* ErrandsUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5BF3FB82B8DDF380023731B /* ErrandsUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E5BF3FA92B8DDF380023731B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5BF3F902B8DDF360023731B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E5BF3F972B8DDF360023731B;
+			remoteInfo = Errands;
+		};
+		E5BF3FB32B8DDF380023731B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E5BF3F902B8DDF360023731B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E5BF3F972B8DDF360023731B;
+			remoteInfo = Errands;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E5BF3F982B8DDF360023731B /* Errands.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Errands.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5BF3F9B2B8DDF360023731B /* ErrandsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrandsApp.swift; sourceTree = "<group>"; };
+		E5BF3F9D2B8DDF360023731B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E5BF3F9F2B8DDF380023731B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E5BF3FA22B8DDF380023731B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E5BF3FA82B8DDF380023731B /* ErrandsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ErrandsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5BF3FAC2B8DDF380023731B /* ErrandsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrandsTests.swift; sourceTree = "<group>"; };
+		E5BF3FB22B8DDF380023731B /* ErrandsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ErrandsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5BF3FB62B8DDF380023731B /* ErrandsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrandsUITests.swift; sourceTree = "<group>"; };
+		E5BF3FB82B8DDF380023731B /* ErrandsUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrandsUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E5BF3F952B8DDF360023731B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5BF3FA52B8DDF380023731B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5BF3FAF2B8DDF380023731B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E5BF3F8F2B8DDF360023731B = {
+			isa = PBXGroup;
+			children = (
+				E5BF3F9A2B8DDF360023731B /* Errands */,
+				E5BF3FAB2B8DDF380023731B /* ErrandsTests */,
+				E5BF3FB52B8DDF380023731B /* ErrandsUITests */,
+				E5BF3F992B8DDF360023731B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E5BF3F992B8DDF360023731B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E5BF3F982B8DDF360023731B /* Errands.app */,
+				E5BF3FA82B8DDF380023731B /* ErrandsTests.xctest */,
+				E5BF3FB22B8DDF380023731B /* ErrandsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E5BF3F9A2B8DDF360023731B /* Errands */ = {
+			isa = PBXGroup;
+			children = (
+				E5BF3F9B2B8DDF360023731B /* ErrandsApp.swift */,
+				E5BF3F9D2B8DDF360023731B /* ContentView.swift */,
+				E5BF3F9F2B8DDF380023731B /* Assets.xcassets */,
+				E5BF3FA12B8DDF380023731B /* Preview Content */,
+			);
+			path = Errands;
+			sourceTree = "<group>";
+		};
+		E5BF3FA12B8DDF380023731B /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				E5BF3FA22B8DDF380023731B /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E5BF3FAB2B8DDF380023731B /* ErrandsTests */ = {
+			isa = PBXGroup;
+			children = (
+				E5BF3FAC2B8DDF380023731B /* ErrandsTests.swift */,
+			);
+			path = ErrandsTests;
+			sourceTree = "<group>";
+		};
+		E5BF3FB52B8DDF380023731B /* ErrandsUITests */ = {
+			isa = PBXGroup;
+			children = (
+				E5BF3FB62B8DDF380023731B /* ErrandsUITests.swift */,
+				E5BF3FB82B8DDF380023731B /* ErrandsUITestsLaunchTests.swift */,
+			);
+			path = ErrandsUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E5BF3F972B8DDF360023731B /* Errands */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5BF3FBC2B8DDF380023731B /* Build configuration list for PBXNativeTarget "Errands" */;
+			buildPhases = (
+				E5BF3F942B8DDF360023731B /* Sources */,
+				E5BF3F952B8DDF360023731B /* Frameworks */,
+				E5BF3F962B8DDF360023731B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Errands;
+			productName = Errands;
+			productReference = E5BF3F982B8DDF360023731B /* Errands.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E5BF3FA72B8DDF380023731B /* ErrandsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5BF3FBF2B8DDF380023731B /* Build configuration list for PBXNativeTarget "ErrandsTests" */;
+			buildPhases = (
+				E5BF3FA42B8DDF380023731B /* Sources */,
+				E5BF3FA52B8DDF380023731B /* Frameworks */,
+				E5BF3FA62B8DDF380023731B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E5BF3FAA2B8DDF380023731B /* PBXTargetDependency */,
+			);
+			name = ErrandsTests;
+			productName = ErrandsTests;
+			productReference = E5BF3FA82B8DDF380023731B /* ErrandsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E5BF3FB12B8DDF380023731B /* ErrandsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5BF3FC22B8DDF380023731B /* Build configuration list for PBXNativeTarget "ErrandsUITests" */;
+			buildPhases = (
+				E5BF3FAE2B8DDF380023731B /* Sources */,
+				E5BF3FAF2B8DDF380023731B /* Frameworks */,
+				E5BF3FB02B8DDF380023731B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E5BF3FB42B8DDF380023731B /* PBXTargetDependency */,
+			);
+			name = ErrandsUITests;
+			productName = ErrandsUITests;
+			productReference = E5BF3FB22B8DDF380023731B /* ErrandsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E5BF3F902B8DDF360023731B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					E5BF3F972B8DDF360023731B = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					E5BF3FA72B8DDF380023731B = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = E5BF3F972B8DDF360023731B;
+					};
+					E5BF3FB12B8DDF380023731B = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = E5BF3F972B8DDF360023731B;
+					};
+				};
+			};
+			buildConfigurationList = E5BF3F932B8DDF360023731B /* Build configuration list for PBXProject "Errands" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E5BF3F8F2B8DDF360023731B;
+			productRefGroup = E5BF3F992B8DDF360023731B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E5BF3F972B8DDF360023731B /* Errands */,
+				E5BF3FA72B8DDF380023731B /* ErrandsTests */,
+				E5BF3FB12B8DDF380023731B /* ErrandsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E5BF3F962B8DDF360023731B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5BF3FA32B8DDF380023731B /* Preview Assets.xcassets in Resources */,
+				E5BF3FA02B8DDF380023731B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5BF3FA62B8DDF380023731B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5BF3FB02B8DDF380023731B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E5BF3F942B8DDF360023731B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5BF3F9E2B8DDF360023731B /* ContentView.swift in Sources */,
+				E5BF3F9C2B8DDF360023731B /* ErrandsApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5BF3FA42B8DDF380023731B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5BF3FAD2B8DDF380023731B /* ErrandsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E5BF3FAE2B8DDF380023731B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5BF3FB92B8DDF380023731B /* ErrandsUITestsLaunchTests.swift in Sources */,
+				E5BF3FB72B8DDF380023731B /* ErrandsUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E5BF3FAA2B8DDF380023731B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E5BF3F972B8DDF360023731B /* Errands */;
+			targetProxy = E5BF3FA92B8DDF380023731B /* PBXContainerItemProxy */;
+		};
+		E5BF3FB42B8DDF380023731B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E5BF3F972B8DDF360023731B /* Errands */;
+			targetProxy = E5BF3FB32B8DDF380023731B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E5BF3FBA2B8DDF380023731B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E5BF3FBB2B8DDF380023731B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E5BF3FBD2B8DDF380023731B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Errands/Preview Content\"";
+				DEVELOPMENT_TEAM = YH4Q7928BQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chadgarrett.Errands;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E5BF3FBE2B8DDF380023731B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Errands/Preview Content\"";
+				DEVELOPMENT_TEAM = YH4Q7928BQ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chadgarrett.Errands;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E5BF3FC02B8DDF380023731B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YH4Q7928BQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chadgarrett.ErrandsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Errands.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Errands";
+			};
+			name = Debug;
+		};
+		E5BF3FC12B8DDF380023731B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YH4Q7928BQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chadgarrett.ErrandsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Errands.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Errands";
+			};
+			name = Release;
+		};
+		E5BF3FC32B8DDF380023731B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YH4Q7928BQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chadgarrett.ErrandsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Errands;
+			};
+			name = Debug;
+		};
+		E5BF3FC42B8DDF380023731B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YH4Q7928BQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.chadgarrett.ErrandsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Errands;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E5BF3F932B8DDF360023731B /* Build configuration list for PBXProject "Errands" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5BF3FBA2B8DDF380023731B /* Debug */,
+				E5BF3FBB2B8DDF380023731B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E5BF3FBC2B8DDF380023731B /* Build configuration list for PBXNativeTarget "Errands" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5BF3FBD2B8DDF380023731B /* Debug */,
+				E5BF3FBE2B8DDF380023731B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E5BF3FBF2B8DDF380023731B /* Build configuration list for PBXNativeTarget "ErrandsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5BF3FC02B8DDF380023731B /* Debug */,
+				E5BF3FC12B8DDF380023731B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E5BF3FC22B8DDF380023731B /* Build configuration list for PBXNativeTarget "ErrandsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5BF3FC32B8DDF380023731B /* Debug */,
+				E5BF3FC42B8DDF380023731B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E5BF3F902B8DDF360023731B /* Project object */;
+}
