@@ -5,6 +5,7 @@
 //  Created by Chad Garrett on 2024/02/27.
 //
 
+import SwiftData
 import SwiftUI
 
 @main
@@ -13,5 +14,6 @@ struct ErrandsApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Errand.self)
     }
 }
